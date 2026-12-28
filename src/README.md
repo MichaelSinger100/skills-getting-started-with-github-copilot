@@ -35,6 +35,15 @@ A super simple FastAPI application that allows students to view and sign up for 
 Signup returns HTTP 400 if the student is already registered (ignoring email
 case and surrounding whitespace) or the activity is full.
 
+## Running backend tests
+
+From the repository root, install the dependencies and run:
+
+```bash
+python -m pip install -r requirements.txt
+python -m pytest tests -v
+```
+
 ## Data Model
 
 The application uses a simple data model with meaningful identifiers:
